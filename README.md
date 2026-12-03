@@ -4,17 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38B2AC&center=true&vCenter=true&width=520&lines=Fullstack+Developer;Laravel+%7C+React+%7C+Vue.js;FastAPI+%7C+Python+%7C+PostgreSQL;Mobile+Developer+with+Flutter" alt="Typing SVG" />
 </p>
 
----
-
-Nama:      Banyu Bening
-Role:      Fullstack Developer
-Fokus:     Web & Mobile
-Stack:     Laravel · Vue.js · React
-           FastAPI · Flutter
-Status:    Open to collaborate 🚀
-
----
-
 ### GitHub Contribution
 
 <p align="center">
